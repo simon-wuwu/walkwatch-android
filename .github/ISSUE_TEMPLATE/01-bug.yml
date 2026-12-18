@@ -1,0 +1,49 @@
+name: 实际使用问题
+description: 已经用过 WalkWatch，想反馈一次误提醒、漏提醒或应用故障。
+title: "[使用问题] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请停稳后再填写，回忆一次实际经历即可，无需边走边看手机或重复危险操作。
+        **这里的内容会公开。** 请勿提交联系方式、设备序列号、具体路线、截图或原始日志。
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 遇到了什么问题？
+      options:
+        - 不希望被提醒时收到了提醒
+        - 预期会有提醒，却没有收到
+        - 有通知，但声音或振动不符合预期
+        - 暂停、恢复或紧急放行异常
+        - 界面、权限或稳定性问题
+        - 其他实际问题
+    validations:
+      required: true
+  - type: textarea
+    id: experience
+    attributes:
+      label: 当时发生了什么？你原本希望怎样？
+      description: 尽量描述先后顺序。涉及步行时，可以补充屏幕是否解锁、步行节奏、是否已经停步。
+      placeholder: 我已停下等人，手机仍亮屏，过了一会儿又振动了一次。我希望停稳后不再提醒。
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 应用版本、手机型号和 Android 版本（选填）
+      description: 只填写能确认的信息。应用版本在设置页底部。
+  - type: input
+    id: settings
+    attributes:
+      label: 监督强度、提醒方式及相关设置（选填）
+      placeholder: 轻松模式，振动，通知已开启，未开启勿扰
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: 以前遇到过几次？（选填）
+      options:
+        - 只遇到这一次
+        - 偶尔出现
+        - 相似情况下经常出现
+        - 记不清

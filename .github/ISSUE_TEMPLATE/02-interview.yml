@@ -1,0 +1,40 @@
+name: 使用意向访谈
+description: 无需安装，分享一次走路时使用手机的经历，以及是否希望收到提醒。
+title: "[使用意向] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请停稳后再填写。你可以只回答第一题。即使完全不希望收到提醒，也欢迎说说原因。
+        **这里的内容会公开。** 无需留下联系方式、真实姓名、具体路线、聊天内容或截图。
+  - type: textarea
+    id: situation
+    attributes:
+      label: 回忆最近一次走路时拿起手机，当时想做什么？后来怎样了？
+      description: 一两句话就好。也可以说说你平时为什么很少这样做。
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: 现在你会怎么处理这种情况？（选填）
+      description: 可以说说已有的习惯、工具，或暂时没有做任何改变的原因。
+  - type: textarea
+    id: timing
+    attributes:
+      label: 什么时候提醒会有帮助？什么时候反而打扰你？（选填）
+  - type: dropdown
+    id: preference
+    attributes:
+      label: 对上面那个场景，你更倾向于哪种方式？（选填）
+      options:
+        - 保持安静，不要提醒
+        - 只显示文字
+        - 短暂振动
+        - 提示音
+        - 暂时遮挡操作区，可以立即放行
+        - 其他方式或还不确定
+  - type: textarea
+    id: concern
+    attributes:
+      label: 哪件事最影响你是否愿意试用？（选填）

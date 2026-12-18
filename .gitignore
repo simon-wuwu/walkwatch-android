@@ -1,0 +1,13 @@
+# Showcase repository. Track only reviewed public assets.
+*
+!/.gitignore
+!/README.md
+!/docs/
+!/docs/preview.png
+!/docs/stop-replay.png
+!/docs/validation.md
+!/docs/replay.csv
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/01-bug.yml
+!/.github/ISSUE_TEMPLATE/02-interview.yml
